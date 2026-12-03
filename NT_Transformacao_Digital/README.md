@@ -11,6 +11,7 @@ Trabalho final da disciplina Transformação Digital. Apresentação em 10/12/20
 | `Planejamento_NT.md` | Planejamento: escolha do objeto, estrutura, cronograma, roteiro da apresentação e perguntas da banca |
 | `fontes/` | Fontes primárias usadas: Manual Prático da Alice (dez/2025), Relatório de Gestão 2025 da CGU e texto do PL 2338/2023 |
 | `gerar_nt.js` | Script que gera o .docx (só é necessário para regerar) |
+| `slides_fonte/` | Cópia de segurança dos slides da apresentação (`previa_slides.png` mostra os 15 slides) |
 
 ## Pendências (com fundo amarelo no .docx)
 
@@ -21,6 +22,15 @@ Trabalho final da disciplina Transformação Digital. Apresentação em 10/12/20
    - nome completo do periódico de Souto, Gomes e Riveros (2025), indicado como "Revista Síntese";
    - volume e páginas de Filgueiras (*AI & Society*).
 4. **Ajuste opcional para a banca:** incluir outros textos do prof. Filgueiras que estejam na bibliografia da disciplina.
+
+## Slides da apresentação (Encontro 8, 10/12/2026)
+
+- **Link:** https://claude.ai/artifact/EDkTmCG9iYznzj2D6z6hiS
+- **Conteúdo:** 14 slides para 20 minutos, mais 1 slide de apoio com as fontes. As notas do apresentador trazem o roteiro com os tempos e a divisão da fala: [A] fala até o slide 7 e [B] fala do slide 8 em diante.
+- **Pendências:**
+  - nomes da dupla na capa;
+  - confirmar o modelo de "ondas" (slide 5).
+- **Exportação:** o próprio link permite exportar para PowerPoint ou PDF (Compartilhar › Exportar).
 
 ## Achados que vale destacar na apresentação
 

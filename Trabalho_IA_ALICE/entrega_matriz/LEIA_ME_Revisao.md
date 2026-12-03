@@ -9,6 +9,13 @@
 | `Matriz_Adequacao_Tecnologica_ISC_TCU_modelo.xlsx` | Modelo original, sem alterações |
 | `02_Trabalho_Final_ALICE_Matriz_Adequacao_versao_do_aluno.docx` | Sua versão do trabalho, como enviada. Não foi alterada |
 | `preencher_matriz.py` | Script que gerou a planilha a partir do modelo. Só é necessário para regerar |
+| `slides_fonte/` | Cópia de segurança dos slides da apresentação da matriz (`previa_slides.png` mostra os 9 slides) |
+
+## Apresentação
+
+- **Link:** https://claude.ai/artifact/4dZtLJ81vnpY5Ankt1Fy9x
+- **Conteúdo:** 9 slides, cerca de 10 minutos, com o roteiro nas notas do apresentador.
+- **Pendência:** confirme a duração exigida. Os slides seguem o trabalho e a planilha: notas 4,17, 3,50 e 2,50.
 
 ## Decisão a confirmar antes de entregar
 
