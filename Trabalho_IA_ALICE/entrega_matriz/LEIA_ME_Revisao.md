@@ -65,7 +65,7 @@ Para o critério 6, a nota 3 também é defensável. Mesmo com ela, a Alice cont
    - planilha do professor: “Transformação Digital” e “Mestrado em Controle e Políticas Públicas”.
 
    Vale uniformizar.
-4. **Erros de digitação na sua versão do .docx** (não corrigi o arquivo):
+4. **Erros de digitação: corrigidos em 3/12** na cópia `02_Trabalho_Final_ALICE_Matriz_Adequacao_corrigido.docx` (e .pdf). A sua versão original foi mantida sem alteração:
    - “Incialmente” → “Inicialmente” (introdução);
    - “A título de execício” → “exercício” (3.2);
    - “é bem provável que aumentam” → “aumentem” (3.4);
