@@ -114,5 +114,13 @@ s['B6'] = "Blockchain (P1: IA – Alice)"
 s['C6'] = "Internet das coisas (P1: BD e cruzamentos)"
 s['D6'] = "Alternativa convencional (P1: ampliação da equipe)"
 
+# P2 e P3: registro de que não se aplicam (a entrega é só a planilha)
+NA = ("Não se aplica. Conforme a orientação da atividade, a matriz foi aplicada a uma única tecnologia já existente "
+      "na Administração Pública, a Alice (CGU), baseada em inteligência artificial. A análise completa está na aba P1, "
+      "cujas colunas de opções foram adaptadas para IA e para as alternativas convencionais pertinentes ao caso.")
+for nome in ['P2 Transferências', 'P3 Monitoramento']:
+    wb[nome]['C9'] = NA
+    wb[nome].row_dimensions[9].height = 52
+
 wb.save(out)
 print("palavras da justificativa:", len(JUST.split()))
