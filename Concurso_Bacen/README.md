@@ -27,7 +27,7 @@ Total: **276 questões** nas baterias, mais **140** nos simulados.
 
 ## Simulados
 
-São **70 questões** cada (todas as disciplinas, menos Português), na proporção do edital. Reserve **3h10**.
+São **70 questões** cada (todas as disciplinas, menos Português), na proporção do edital. Reserve **3h15**.
 
 | Simulado | Caderno | Gabarito comentado |
 |:-:|---|---|

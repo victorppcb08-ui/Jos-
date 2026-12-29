@@ -29,9 +29,8 @@
 
 ## 2. O que conferir antes da prova
 
-- **Valores da Lei nº 14.133 para 2027:** o ato que atualiza os limites não foi localizado. Os do material valem para 2026.
+- **Valores da Lei nº 14.133 para 2027 (prioridade):** o ato que atualiza os limites costuma sair nos últimos dias de dezembro e não havia sido localizado até 29/12/2026. Os do material valem para 2026.
 - **Suprimento de fundos:** percentuais e limites vieram de fonte secundária.
-- **Restos a pagar (Decreto nº 93.872/1986, art. 68):** a regra veio de fontes secundárias.
 - **ADIs 7156 e 7236:** usamos o noticiário do julgamento. Leia a tese do acórdão.
 - **PEC nº 65/2023** (regime do BC): veja se foi promulgada.
 - **ADIs contra a EC nº 141/2026:** veja se houve decisão.

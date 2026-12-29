@@ -41,7 +41,10 @@
 
 - **Autarquia de natureza especial**, sem vinculação a Ministério, tutela ou subordinação, com **autonomia técnica, operacional, administrativa e financeira**, investidura a **termo** e estabilidade dos dirigentes no mandato.
 - **Objetivo fundamental:** assegurar a **estabilidade de preços**. **Secundários** (sem prejuízo do fundamental): zelar pela estabilidade e eficiência do **sistema financeiro**, suavizar flutuações da **atividade econômica** e fomentar o **pleno emprego**.
-- **Mandatos de 4 anos**, com uma recondução, **não coincidentes** com o do Presidente da República.
+- **Diretoria Colegiada:** **9 membros** (o Presidente e 8 Diretores), indicados e nomeados pelo Presidente da República **após aprovação do Senado**.
+- **Mandatos de 4 anos**, com **uma** recondução, **não coincidentes** com o do Presidente da República: o do Presidente do BC começa em **1º de janeiro do terceiro ano** do mandato presidencial.
+- **Exoneração (art. 5º):** a pedido; enfermidade incapacitante; condenação (transitada em julgado ou por órgão colegiado) por improbidade ou crime que acarrete proibição de acesso a cargos públicos; ou **desempenho insuficiente comprovado e recorrente**. Nesta última, o **CMN** propõe e o **Senado** aprova por **maioria absoluta**.
+- **Quarentena:** **6 meses** sem atuar em instituições do SFN, com remuneração compensatória (art. 10).
 - As **metas de inflação** são estabelecidas pelo **CMN**; o BC as persegue.
 - **Vedação (CF, art. 164, § 1º):** o BC **não** pode conceder, direta ou indiretamente, empréstimos ao Tesouro nem a órgão ou entidade que não seja instituição financeira. **Pode** comprar e vender títulos do Tesouro para regular a oferta de moeda ou a taxa de juros.
 
@@ -60,7 +63,10 @@
 
 ⚠️ **ALERTA:** salário do servidor, limpeza, vigilância e reforma do prédio → **OGU**. Remuneração de operações compromissadas, custo das reservas, produção de cédulas → **OAM**.
 
-- As receitas e despesas do OAM são classificadas em **primárias** ou **financeiras**, conforme definição do BC.
+- As receitas e despesas do OAM são **financeiras** (remuneração de operações ativas e passivas) ou **primárias** (as demais).
+- **Proposta:** o BC submete o OAM ao **CMN** na **primeira quinzena de agosto**.
+- **Execução (Resolução CMN nº 5.090/2023, arts. 10 a 13):** despesas **primárias** do OAM exigem **empenho, liquidação e pagamento**, e é vedada a execução sem prévio empenho. As **financeiras** são **estimativas**, seguem a **competência** e independem de dotação. O BC remaneja dotações primárias até **30%** do valor global aprovado; acima disso, ou para aumentar o total, autoriza o **CMN**.
+- **Meio circulante** (aquisição, distribuição, guarda e destruição de numerário) é despesa do **OAM**.
 - O OAM costuma ser apontado como **mitigação** ao princípio da **unidade/universalidade**. O TCU examinou o tema no **Acórdão nº 2.705/2022-Plenário**.
 - **LRF, art. 7º:** o resultado **positivo** do BC é **receita do Tesouro**; o **negativo** é **obrigação do Tesouro** para com o BC, consignada em dotação específica. A **Lei nº 13.820/2019** detalha essa relação, inclusive a **reserva de resultado** com ganhos cambiais.
 - **LRF, art. 9º, § 5º:** em até **90 dias** após cada **semestre**, o BC apresenta, em reunião conjunta das comissões do **Congresso**, avaliação dos objetivos e metas das políticas monetária, creditícia e cambial e o **custo fiscal** de suas operações.
@@ -218,7 +224,7 @@ Despesas **empenhadas e não pagas até 31/12**.
 | **Não** podem, em regra, ser cancelados (o credor cumpriu a obrigação) | Podem ser cancelados |
 
 - No ano da inscrição, RP é **receita extraorçamentária** no balanço financeiro (compensa a inclusão na despesa). No ano do pagamento, é **despesa extraorçamentária**.
-- **Bloqueio na União (Decreto nº 93.872/1986, art. 68):** os **não processados não liquidados** são bloqueados em **30 de junho do segundo ano subsequente** ao da inscrição, com exceções. Os **não desbloqueados** são cancelados ao fim daquele exercício; os **desbloqueados e não liquidados**, em **31 de dezembro do ano seguinte** ao do bloqueio.
+- **Bloqueio na União (Decreto nº 93.872/1986, art. 68):** os **não processados não liquidados** são bloqueados em **30 de junho do segundo ano subsequente** ao da inscrição, com exceções (Ministério da Saúde, emendas impositivas individuais e de bancada, Novo PAC). A unidade gestora pode **desbloquear até 31 de dezembro** do ano do bloqueio, se a execução já tiver **começado** (entrega parcial ou medição atestada). Os **não desbloqueados** são cancelados ao fim daquele exercício; os **desbloqueados e não liquidados**, em **31 de dezembro do ano seguinte** ao do bloqueio.
 - **LRF, art. 42:** nos **dois últimos quadrimestres do mandato**, é vedado contrair obrigação que não possa ser cumprida nele, ou com parcelas para o ano seguinte **sem disponibilidade de caixa**.
 
 *Exemplo:* empenhado 1.000; liquidado 800; pago 650. RPP = 800 − 650 = **150**. RPNP = 1.000 − 800 = **200**.
@@ -239,7 +245,7 @@ Entrega de numerário a **servidor**, **sempre precedida de empenho** na dotaç�
 
 - **Hipóteses (Decreto nº 93.872, art. 45):** despesas **eventuais** que exijam pronto pagamento; de caráter **sigiloso**; de **pequeno vulto**.
 - **Vedado a:** responsável por **dois** suprimentos; servidor **em alcance** ou declarado em alcance; quem tenha a **guarda do material** a adquirir (salvo se não houver outro); quem não prestou contas no prazo.
-- Instrumento usual: **Cartão de Pagamento do Governo Federal (CPGF)**. Aplicação em até **90 dias**; prestação de contas em até **30 dias** após o prazo de aplicação.
+- Instrumento: **Cartão de Pagamento do Governo Federal (CPGF)**. O **saque** é, em regra, **vedado**, e não se abre conta bancária para suprimento (arts. 45, §§ 5º e 6º, e 45-A). Aplicação em até **90 dias**; prestação de contas em até **30 dias** após o prazo de aplicação.
 - **Limites (Portaria Normativa MF nº 1.344/2023):** atrelados ao art. 75 da Lei nº 14.133. Com os valores de 2026: concessão até **50%** (R$ 32.746,06 em compras e serviços; R$ 65.492,10 em obras e engenharia) e pequeno vulto, por despesa, até **5%** (R$ 3.274,61 e R$ 6.549,21). São percentuais colhidos em fonte secundária: confira a norma.
 
 ⚠️ **ALERTA:** é **vedado fracionar** a despesa para caber no limite. Suprimento é **despesa orçamentária** desde a concessão; a devolução no mesmo exercício **anula** a despesa e, em exercício posterior, vira **receita**.
