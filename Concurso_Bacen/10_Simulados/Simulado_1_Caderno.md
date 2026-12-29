@@ -170,8 +170,8 @@
 
 (A) pedir exoneração.  
 (B) cumpri-la, em razão da hierarquia.  
-(C) deixar de cumpri-la e representar contra a ilegalidade.  
-(D) cumpri-la e representar depois.  
+(C) recusá-la e representar contra a ilegalidade.  
+(D) cumpri-la e só depois representar à autoridade superior.  
 (E) cumpri-la, se for dada por escrito.  
 
 

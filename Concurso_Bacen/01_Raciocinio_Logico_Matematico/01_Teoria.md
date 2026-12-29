@@ -240,6 +240,8 @@ VP (postecipada) = P·[1 − (1 + i)⁻ⁿ]/i  VF = P·[(1 + i)ⁿ − 1]/i
 
 **Perpetuidade:** VP = P/i.
 
+- **Série variável** (parcelas diferentes): não há fórmula única; traga **cada parcela** à data focal e some. *Exemplo:* R$ 110 em 1 mês e R$ 242 em 2 meses, a 10% a.m.: 110 ÷ 1,1 + 242 ÷ 1,21 = 100 + 200 = **R$ 300**.
+
 ### 7.4 Sistemas de amortização 🎯
 
 **Parcela = Amortização + Juros**; os **juros** incidem sempre sobre o **saldo devedor anterior**.

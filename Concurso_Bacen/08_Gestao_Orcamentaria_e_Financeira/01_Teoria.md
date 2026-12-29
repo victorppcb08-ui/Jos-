@@ -468,6 +468,10 @@ Entrega de numerário a **servidor**, **sempre precedida de empenho** na dotaç�
 | Pagamento | Pago ÷ liquidado |
 | Peso dos RP | Inscritos em RP ÷ empenhado |
 
+- **Revisão de estimativas:** compare projeção e dotação ao longo do ano; se faltar, peça crédito ou replaneje; se sobrar, ofereça o saldo **a tempo** de ser reaproveitado.
+- **Priorização da alocação:** primeiro as **obrigatórias** e os contratos em vigor; depois, conservação do patrimônio e projetos **em andamento** (LRF, art. 45); por fim, projetos novos, ordenados por critério objetivo (risco, impacto, custo-benefício, alinhamento estratégico).
+- **Avaliação de alternativas** (compra × locação × execução direta × terceirização × adesão a ata): compare o **custo total no ciclo de vida**, a qualidade, os riscos e o prazo, e registre a escolha no **ETP**. O art. 44 da Lei nº 14.133/2021 manda considerar custos e benefícios de **compra e locação**.
+- **Custos por tipo de despesa administrativa:** infraestrutura predial e licenças tendem a ser **fixos**; energia, combustível, diárias e material, **variáveis**; telefonia com franquia, **semivariável**.
 - **Custo-benefício:** tudo em **dinheiro**. **Custo-efetividade:** custo por unidade de **resultado**. **VPL > 0** e **TIR > taxa mínima** indicam viabilidade.
 
 ⚠️ **ALERTA:** gastar **menos** que o orçado **não** é automaticamente bom. Pode indicar **subexecução** ou atraso.

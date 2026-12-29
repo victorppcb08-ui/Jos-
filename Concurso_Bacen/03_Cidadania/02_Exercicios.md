@@ -18,16 +18,16 @@
 (A) praticá-lo e comunicar o fato após a produção dos efeitos.  
 (B) praticá-lo, pois tudo o que é legal é moralmente legítimo.  
 (C) delegar a prática do ato a um colega.  
-(D) abster-se, pois a finalidade estranha ao interesse público vicia a conduta.  
-(E) praticá-lo, desde que o amigo não lhe ofereça vantagem.  
+(D) abster-se, pois falta à conduta a finalidade pública.  
+(E) praticá-lo, desde que o amigo não lhe ofereça vantagem em troca do benefício.  
 
 
 **Questão 3.** A cidadania, na concepção contemporânea compatível com a Constituição de 1988:
 
-(A) compreende direitos e deveres, além de participação e controle social sobre o Estado.  
+(A) compreende direitos, deveres, participação e controle social.  
 (B) limita-se ao exercício do voto em eleições periódicas.  
 (C) depende da comprovação de renda e de escolaridade.  
-(D) dispensa o acesso à informação produzida pelo poder público.  
+(D) dispensa o acesso do cidadão à informação produzida pelo poder público.  
 (E) é exercida apenas por ocupantes de cargos públicos.  
 
 
@@ -47,8 +47,8 @@
 
 (A) deve informar apenas o que for favorável ao cidadão.  
 (B) pode omitir a informação, para preservar a imagem do órgão.  
-(C) não pode omitir nem falsear a verdade, ainda que contrária aos interesses do cidadão ou da Administração.  
-(D) pode falsear a informação, se isso evitar conflito.  
+(C) não pode omitir nem falsear a verdade, ainda que ela contrarie esses interesses.  
+(D) pode falsear a informação, se isso evitar conflito e a falha for corrigida depois pelo órgão.  
 (E) deve encaminhar o cidadão ao Poder Judiciário.  
 
 
@@ -56,8 +56,8 @@
 
 (A) permitida, desde que o amigo prometa não repetir o fato.  
 (B) permitida, pois a lealdade entre colegas prevalece.  
-(C) irrelevante, pois só o autor da alteração responde eticamente.  
-(D) vedada, pois configura conivência com infração em função de espírito de solidariedade.  
+(C) irrelevante, pois só o autor da alteração responde perante a Comissão de Ética.  
+(D) vedada, pois configura conivência com a infração.  
 (E) recomendada, para preservar a harmonia da equipe.  
 
 
@@ -73,8 +73,8 @@
 **Questão 8.** Para fins de apuração do comprometimento ético, o Código de Ética considera servidor público:
 
 (A) somente o ocupante de cargo efetivo aprovado em concurso.  
-(B) também quem presta serviço temporário ou excepcional, ainda que sem retribuição financeira, ligado a órgão estatal.  
-(C) somente o ocupante de cargo efetivo ou em comissão remunerado.  
+(B) também quem presta serviço temporário, ainda que sem retribuição financeira.  
+(C) somente o ocupante de cargo efetivo ou em comissão, com remuneração paga pelo Tesouro.  
 (D) qualquer cidadão que utilize serviço público.  
 (E) somente quem trabalha há mais de três anos no órgão.  
 
@@ -115,7 +115,7 @@
 (B) só poderá ser apurado após ação rescisória.  
 (C) deverá ser arquivado de ofício pela chefia.  
 (D) poderá ser apurado e punido, pois a absolvição não negou o fato nem a autoria.  
-(E) não poderá ser apurado, em razão da absolvição.  
+(E) não poderá ser apurado, pois a decisão criminal sempre vincula a Administração.  
 
 
 **Questão 13.** A ação disciplinar relativa a infração punível com suspensão, que não constitua crime, prescreve em:
@@ -129,9 +129,9 @@
 
 **Questão 14.** Sobre a conversão da suspensão em multa, é correto afirmar que ela:
 
-(A) é direito subjetivo do servidor.  
+(A) é direito subjetivo do servidor suspenso.  
 (B) dispensa o servidor de comparecer ao serviço.  
-(C) ocorre por conveniência do serviço, com permanência obrigatória do servidor em trabalho.  
+(C) ocorre por conveniência do serviço.  
 (D) aplica-se também à demissão.  
 (E) corresponde a 100% da remuneração por dia.  
 
@@ -159,9 +159,9 @@
 
 **Questão 17.** Um servidor, por negligência, deixou de conferir uma fatura, o que causou prejuízo ao erário. Não houve intenção de lesar. Quanto à improbidade administrativa:
 
-(A) não há improbidade, por ausência de dolo, sem prejuízo de outras responsabilidades.  
+(A) não há improbidade, por ausência de dolo.  
 (B) há improbidade por violação a princípios.  
-(C) há improbidade por enriquecimento ilícito.  
+(C) há improbidade por enriquecimento ilícito de terceiro.  
 (D) há improbidade, com pena reduzida pela metade.  
 (E) há improbidade por lesão ao erário, na forma culposa.  
 
@@ -204,7 +204,7 @@
 
 **Questão 22.** Um dirigente nomeou, para cargo em comissão, o sobrinho de outro dirigente, que, em troca, nomeou a irmã do primeiro. Presentes o dolo e a finalidade ilícita, a conduta:
 
-(A) é ato de improbidade contra os princípios, pois a lei alcança designações recíprocas.  
+(A) é ato de improbidade contra os princípios da Administração.  
 (B) só seria ilícita se o parentesco fosse de até segundo grau.  
 (C) é ato de improbidade por lesão ao erário, com dano presumido.  
 (D) é lícita, pois não houve nomeação de parente próprio.  

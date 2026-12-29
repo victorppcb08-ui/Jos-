@@ -172,7 +172,7 @@
 (B) atender os usuários por ordem de afinidade.  
 (C) utilizar plenamente as prerrogativas em benefício da categoria.  
 (D) obedecer ao superior, mesmo em caso de vantagem indevida.  
-(E) resistir a pressões que visem à obtenção de favores indevidos e denunciá-las.  
+(E) resistir a pressões por favores indevidos e denunciá-las.  
 
 
 **Questão 19.** Conforme a Lei nº 8.429/1992, o particular que não é agente público:
@@ -189,7 +189,7 @@
 (A) proibida e punível com suspensão.  
 (B) permitida apenas durante licença não remunerada.  
 (C) proibida e punível com demissão.  
-(D) permitida, pois a lei ressalva a condição de acionista, cotista ou comanditário.  
+(D) permitida, por ressalva expressa da lei.  
 (E) permitida apenas a ocupantes de cargo em comissão.  
 
 

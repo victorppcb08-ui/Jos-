@@ -8,7 +8,7 @@
 
 ## 0. Contexto no Banco Central
 
-A **Lei nº 9.650/1998, art. 5º**, inclui entre as atribuições do Técnico a "**execução e supervisão das atividades de segurança institucional**", com destaque para a proteção de **autoridades, servidores, instalações, numerário e informações**. Isso explica a disciplina e serve de contexto para casos.
+A **Lei nº 9.650/1998, art. 5º, IX**, atribui ao Técnico a "**execução e supervisão das atividades de segurança institucional do Banco Central do Brasil, especialmente no que se refere aos serviços do meio circulante e à proteção de autoridades internas**". No exercício dessa atribuição, a lei autoriza a condução de veículos e o **porte de arma**, observadas a habilitação técnica e a Lei nº 10.826/2003 (§§ 1º e 2º). Isso explica a disciplina e fornece o contexto dos casos: numerário, autoridades, instalações e informação.
 
 **Segurança institucional (orgânica):** medidas para **prevenir, detectar, obstruir e neutralizar** ameaças a **pessoas, áreas e instalações, material/numerário, informação e imagem**.
 
