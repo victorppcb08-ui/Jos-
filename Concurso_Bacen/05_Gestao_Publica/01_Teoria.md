@@ -232,7 +232,7 @@ Especialização do trabalho, departamentalização, cadeia de comando, **amplit
 - **Ordem do art. 169 (excesso de pessoal):** (1) reduzir ao menos **20%** das despesas com comissionados e funções; (2) exonerar **não estáveis**; (3) exonerar **estáveis**.
 - **Contrato de desempenho** (art. 37, § 8º; Lei nº 13.934/2019): amplia autonomia em troca de metas.
 - **Lei nº 14.965/2024** (normas gerais de concursos): em regra, produz efeitos a partir de **1º/1/2028**, admitida a antecipação por ato autorizativo.
-- **Banco Central:** servidores regidos pela Lei nº 8.112/1990 e pela carreira da **Lei nº 9.650/1998** (Especialista: cargos de Auditor (antes Analista) e Técnico; Procurador).
+- **Banco Central:** servidores regidos pela Lei nº 8.112/1990 e pela carreira da **Lei nº 9.650/1998** (Especialista, com os cargos de Auditor (antigo Analista, renomeado pela Lei nº 15.141/2025; o edital ainda diz "Analistas") e de Técnico; e Procurador).
 
 ⚠️ **ALERTA:** a EC nº 19/1998 havia flexibilizado o **regime jurídico único**. Em novembro de 2024, no julgamento da **ADI 2.135**, o STF considerou válida essa alteração, com efeitos **para o futuro** e sem mudar o regime dos atuais servidores. A exigência de concurso permanece.
 
